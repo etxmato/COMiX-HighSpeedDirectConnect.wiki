@@ -4,4 +4,4 @@ To get the highest speed possible make sure that the line and character delays i
 
 Default baud rate is set to 9600 baud for use with a COMiX running on 2.8224 MHz.
 
-For other CPU or baud rates first use the BAUD command as described in section 2.
+For other CPU or baud rates first use the BAUD command as described in [Auto Baud](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-COMiX-Commands#auto-baud).
