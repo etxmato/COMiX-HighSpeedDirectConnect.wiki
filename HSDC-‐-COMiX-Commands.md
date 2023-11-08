@@ -6,7 +6,7 @@ BAUD
 The COMiX is now waiting for a 'return' character from the terminal, type the return (on the terminal) and the COMiX will come back with the READY prompt. The new baud rate should now be set, a restart or power on will set the baud rate to default.
 
 We have tested the following:
-- Default setting, COMiX CPU 2.8224 MHz - 9600 Baud
+- Default setting, COMiX CPU 2.8 MHz - 9600 Baud
 - COMiX CPU 6 MHz - 9600 baud
 - COMiX CPU 6 Mhz - 19200 baud
 
