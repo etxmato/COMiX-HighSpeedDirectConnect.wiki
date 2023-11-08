@@ -1,1 +1,4 @@
-...
+Now you have your High Speed Direct Connection on your COMiX running, you might ask yourself where to find COMX software and which software to try out. Here are some tips!
+
+All COMX software rescued from tapes and floppy disks is available in the Emma 02 'archive'. To access that either install Emma 02 from this [download](https://www.emma02.hobby-site.com/download.html) page or alternatively directly from the Emma 02 [GitHub](https://github.com/etxmato/emma_02/tree/master/data/Comx)
+
