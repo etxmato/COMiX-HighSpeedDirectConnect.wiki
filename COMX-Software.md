@@ -7,3 +7,12 @@ All COMX software rescued from tapes and floppy disks is available in the Emma 0
 # What to try
 
 Let's start with my own (or my brother and mine), you can find a summary here: [F&M Software](https://www.emma02.hobby-site.com/comx_fandm.html)
+
+Some other favourites games:
+* Get Your Gadget - from Jeroen Griffin and Robbert Nix
+* Boulderdash - from Ahon
+* Eet men wurm, COMX Dragon, Gatemaster, Hit and Run, Space Invaders - from COMX
+* Xbomber, Xchase, Xhorde, Xshoot, Xsnake, Xstinger and Xverbix - new games from Fabrizio-Caruso
+
+I'm sure I forgot some...
+
