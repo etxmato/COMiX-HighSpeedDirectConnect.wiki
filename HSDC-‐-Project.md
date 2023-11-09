@@ -54,6 +54,21 @@ Nothing loads correct on 9600 baud, suspicion is that the code between Lee's byt
 
 Test ROM V1.04 made available with a major optimization in the code.
 
+# October 7th-8th
+
+Test ROM V1.05 made available including PSAVE code and a 4800 baud version.
+
+Andrew managed to get 4800 baud load to work but 9600 still didn't work at all. At this time we have no idea why 9600 baud doesn't work. Plan is to move Emma 02 testing to windows so we can connect the same terminal SW (TeraTerm) that Andrew is using to see if that gives the same problems as on the real COMiX.
+
+# October 9th
+
+Test ROM V1.06 made available with a corrected byte load routine. Instead of guessing the delay timing Hank rightly pointed out that calculating it was a better approach. This was done for V1.06.
+
+Unfortunately this version didn't load anything on the real COMiX and just came back with ERR CODE 57.
+
+
+
+
 ... to be continued
 
 
