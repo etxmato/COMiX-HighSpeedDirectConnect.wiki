@@ -23,4 +23,4 @@ Bug fixes:
 * Crash fixed when typing READ x when no DATA statement is available in the loaded BASIC program
 * Crash fixed when EDIT x was used where x was not an integer value like EDIT (10
 
-Included High Speed Direct Connect FW V1.00, see https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-COMiX-Commands
+Included High Speed Direct Connect FW V1.00, see also [HSDC - COMiX Commands](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-COMiX-Commands).
