@@ -98,11 +98,33 @@ And YES - PSAVE was working and on 9600 baud.
 
 We did still have some smaller issues and noticed PSAVE was indeed running on 9600 baud but PLOAD was very slow.
 
-# October 20th
+# October 20th-22nd
 
 We figured out that TeraTerm and other terminal SW we tried was adding delays between sending bytes. When we set that delay to 0ms we got the 9600 baud. Due to the optimization we did in the PLOAD code it actually worked with a 0ms additional delay. Most other existing routines demand a 5ms delay if I’m correct which would slow down loading a bit.
 
+As it started to look like we were getting to the end of this project we discussed the welcome message on startup. You can see the result yourselves!
 
+We also still had the idea to add an auto baud and with that maybe support for COMiX turbo mode. In theory with a 6 Mhz CPU we should be able to get baud rate up to 19200.
+
+I provided Test ROM V1.11 with option to patch delay values manually with POKE commands.
+
+# October 23rd
+
+My wife and me were on our way for a 5 day trip to London and Andrew reported that Turbo 6 Mhz CPU worked perfectly both on 9600 and 19200 baud!
+
+At this stage I was quite proud that in one month we had reached this milestone, and managed to load and save 20K files over a serial cable in 10 seconds! Note time spend on this project on a daily basis was probably only 1 hour per person.
+
+# October ?
+
+Test ROM V1.12 with BAUD command.
+
+# November 1st-2nd
+
+I found a bug causing problems loading some specific SW. This bug was in the code since the start but would only happen on .comx files that were originally loaded from floppy disk. All SW recovered from tapes did work. A bit of an error from my side as I had kept the PLOAD BASIC 'parameter setting routine' (DEFUS and EOP) as is, however that assumed DEFUS value is always stored on 0x4400 (or in the first actual data byte). That is not (always) the case for files loaded from floppy disk.
+
+Test ROM V1.13 fixed this issue.
+
+November 3rd-
 
 ... to be continued
 
