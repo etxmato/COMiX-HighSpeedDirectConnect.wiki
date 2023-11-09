@@ -158,7 +158,7 @@ I found a bug causing problems loading some specific SW. This bug was in the cod
 
 Test ROM V1.14 fixed this issue.
 
-November 3rd-7th
+# November 3rd-7th
 
 I had DLOAD/DSAVE working for a while but the implementation wasn’t compatible with the SuperBoard or Emma 02 .comx format. Probably not the most important but I thought it would be better to try and make them compatible. This took a few versions but in the end I managed to do this without the need to update the SB FW. New Emma 02 and SB PC SW is needed.
 
