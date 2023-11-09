@@ -22,3 +22,5 @@ Bug fixes:
 * Crash fixed when 65535 (or higher) line number is used
 * Crash fixed when typing READ x when no DATA statement is available in the loaded BASIC program
 * Crash fixed when EDIT x was used where x was not an integer value like EDIT (10
+
+Included High Speed Direct Connect FW V1.00, see 
