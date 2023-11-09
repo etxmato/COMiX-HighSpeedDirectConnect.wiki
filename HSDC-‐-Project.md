@@ -58,14 +58,49 @@ Test ROM V1.04 made available with a major optimization in the code.
 
 Test ROM V1.05 made available including PSAVE code and a 4800 baud version.
 
-Andrew managed to get 4800 baud load to work but 9600 still didn't work at all. At this time we have no idea why 9600 baud doesn't work. Plan is to move Emma 02 testing to windows so we can connect the same terminal SW (TeraTerm) that Andrew is using to see if that gives the same problems as on the real COMiX.
+Andrew managed to get 4800 baud load to work but 9600 still didn't work at all. At this time we have no idea why 9600 baud doesn't work.
 
-# October 9th
+# October 9th-10th
 
-Test ROM V1.06 made available with a corrected byte load routine. Instead of guessing the delay timing Hank rightly pointed out that calculating it was a better approach. This was done for V1.06.
+Test ROM V1.06 made available with a corrected byte load routine???
 
 Unfortunately this version didn't load anything on the real COMiX and just came back with ERR CODE 57.
 
+# October 11th
+
+Test ROM V1.07 made available with some long shot changes but this also didn’t work.
+
+# October 12th
+
+Plan is to move Emma 02 testing to windows so we can connect the same terminal SW (TeraTerm) that Andrew is using to see if that gives the same problems as on the real COMiX.
+
+In the meantime Andrew confirmed that PLOAD with ML code only works on 4800 baud.
+
+# October 13th-14th
+
+Initially it looked like the Emma 02 setup with PC terminal SW behaved the same as the real COMiX setup, however this was not the case. At this stage I felt it was getting difficult to get it working on 9600 baud.
+
+As another long shot we decided to reduce the delay with two instructions as when using autobaud routines that delay was sometimes showing. For this Test ROM V1.08 made available.
+
+# October 15th
+
+We finally got load on 9600 baud working, the delay reduction paid off! 
+
+Save still came back with strange results and we could make no sense of the data received on the PC. I think at some stage Andrew mentioned that we should maybe reverse Q as well. I kind of dismissed that as on Emma 02 I was not using a reversed Q.
+
+We also started discussing if it would be good to add an auto baud routine so we could handle different CPU speeds (PAL, NTSC, COMiX, COMX, turbo mode etc.).
+
+# October 16th-17th
+
+Instead of guessing the delay timing Hank rightly pointed out that calculating it was a better approach. This was done for V1.09. I got the feeling that the data received on the PC looked a bit inverted. Not exact but every low  byte came over as high and the other way around. So next to the calculated delay I added a version with reversed Q as Andrew had suggested a few days earlier.
+
+And YES - PSAVE was working and on 9600 baud. 
+
+We did still have some smaller issues and noticed PSAVE was indeed running on 9600 baud but PLOAD was very slow.
+
+# October 20th
+
+We figured out that TeraTerm and other terminal SW we tried was adding delays between sending bytes. When we set that delay to 0ms we got the 9600 baud. Due to the optimization we did in the PLOAD code it actually worked with a 0ms additional delay. Most other existing routines demand a 5ms delay if I’m correct which would slow down loading a bit.
 
 
 
