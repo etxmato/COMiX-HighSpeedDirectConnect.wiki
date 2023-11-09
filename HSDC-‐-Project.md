@@ -114,9 +114,9 @@ My wife and me were on our way for a 5 day trip to London and Andrew reported th
 
 At this stage I was quite proud that in one month we had reached this milestone, and managed to load and save 20K files over a serial cable in 10 seconds! Note time spend on this project on a daily basis was probably only 1 hour per person.
 
-# October ?
+# October 28th
 
-Test ROM V1.12 with BAUD command.
+Test ROM V1.12 with BAUD command and also a small addition to show execution address when loading ML only .comx files.
 
 # November 1st-2nd
 
@@ -124,9 +124,11 @@ I found a bug causing problems loading some specific SW. This bug was in the cod
 
 Test ROM V1.13 fixed this issue.
 
-November 3rd-
+November 3rd-7th
 
-... to be continued
+I had DLOAD/DSAVE working for a while but the implementation wasn’t compatible with the SuperBoard or Emma 02 .comx format. Probably not the most important but I thought it would be better to try and make them compatible. This took a few versions but in the end I managed to do this without a need to update the SB FW. New Emma 02 and SB PC SW is needed.
+
+Final version was Test ROM V1.17.
 
 
 
