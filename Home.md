@@ -12,6 +12,6 @@ HSDC Manual
 
 [FW Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-Project)
 
-[COMX/COMiX FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/FW-revisions)
+[COMX FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/FW-revisions)
 
 [COMX Software](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Software)
