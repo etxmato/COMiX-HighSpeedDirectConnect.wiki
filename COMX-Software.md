@@ -17,7 +17,7 @@ My favourites from F&M:
 Some other favourites games:
 * Get Your Gadget - from Jeroen Griffin and Robbert Nix
 * Boulderdash - from Ahon
-* Eet men wurm, COMX Dragon, Gatemaster, Hit and Run, Space Invaders - from COMX
+* Eet een wurm, COMX Dragon, Gatemaster, Hit and Run, Space Invaders - from COMX
 * Xbomber, Xchase, Xhorde, Xshoot, Xsnake, Xstinger and Xverbix - new games from Fabrizio-Caruso
 
 I'm sure I forgot some...
