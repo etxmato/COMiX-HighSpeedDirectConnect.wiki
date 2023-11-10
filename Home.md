@@ -4,12 +4,14 @@ With the High Speed Direct Connect HW & SW for the COMiX it is possible to trans
 
 # Table of contents
 
-[FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/FW-revisions)
+HSDC Manual
 
-[HSDC - COMiX Commands](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-COMiX-Commands)
+* [HSDC - COMiX Commands](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-COMiX-Commands)
 
-[HSDC - Terminal SW](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-Terminal-SW)
+* [HSDC - Terminal SW](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-Terminal-SW)
 
-[HSDC - Project](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-Project)
+[FW Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-Project)
+
+[COMX/COMiX FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/FW-revisions)
 
 [COMX Software](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Software)
