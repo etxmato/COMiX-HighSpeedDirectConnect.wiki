@@ -154,7 +154,14 @@ Andrew tested BAUD on a real COMiX, confirming it indeed detected the right dela
 
 # November 1st-2nd
 
-I found a bug causing problems loading some specific SW. This bug was in the code since the start but would only happen on .comx files that were originally loaded from floppy disk. All SW recovered from tapes did work. My mistake as I had kept the PLOAD BASIC 'parameter setting routine' (for DEFUS and EOP) as was in the cassette PLOAD. However those routines assume that the DEFUS value is always stored on 0x4400 (or in the first actual data byte). That is however not (always) the case for files loaded from floppy disk.
+Early November I was getting close to finalising the FW. As I had some space left I decided to look at what COMX ROM bugs I had fixed in the SB FW and could port to the HSDC FW. I managed the following bug fixes:
+* Shape of #: top horizontal line 1 line lower 
+* Shape of &: 1 line up
+* Crash fixed when 65535 (or higher) line number is used
+* Crash fixed when typing READ x when no DATA statement is available in the loaded BASIC program
+* Crash fixed when EDIT x was used where x was not an integer value like EDIT (10
+
+I also found a bug in the PLOAD causing problems loading some specific SW. This bug was in the code since the start but would only happen on .comx files that were originally loaded from floppy disk. All SW recovered from tapes did work. My mistake as I had kept the PLOAD BASIC 'parameter setting routine' (for DEFUS and EOP) as was in the cassette PLOAD. However those routines assume that the DEFUS value is always stored on 0x4400 (or in the first actual data byte). That is however not (always) the case for files loaded from floppy disk.
 
 Test ROM V1.14 fixed this issue.
 
