@@ -6,7 +6,12 @@ All COMX software rescued from tapes and floppy disks is available in the Emma 0
 
 # What to try
 
-Let's start with my own (or my brother and mine), you can find a summary here: [F&M Software](https://www.emma02.hobby-site.com/comx_fandm.html)
+Let's start with my own (or my brother and mine), you can find a summary here: [F&M Software](https://www.emma02.hobby-site.com/comx_fandm.html).
+
+My favourites from F&M:
+* Happiehap - the PacMan clone
+* Spellenslag / Tennismania - pong clone, actually we wrote this with our cousin, Steven de Vries
+* Zoek de Trein / Trainspotting - written in BASIC, brilliant graphics thanks to Frank.
 
 Some other favourites games:
 * Get Your Gadget - from Jeroen Griffin and Robbert Nix
