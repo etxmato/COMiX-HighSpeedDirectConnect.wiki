@@ -12,7 +12,7 @@ My favourites from F&M:
 * Happiehap: the PacMan clone
 * Spellenslag / Tennismania: pong clone, actually we wrote this with our cousin, Steven de Vries
 * Zoek de Trein / Trainspotting: written in BASIC, brilliant graphics thanks to Frank.
-* F&M Monitor+: standard 'monitor' program to write machine code software (using hex code) and to inspect memory. One unique feature is the ability to insert 'NOP' (or #C4) instructions anywhere in the written code and at the same time 'translating' 1802 branch instructions. This includes additional 'inserts' if a short branch has to be changed to a long branch and as such needs 3 bytes instead of 2; also the branch itself will in such cases be changed to a long branch. 
+* F&M Monitor+: 'monitor' program to write machine code software (using hex code) and to inspect memory. One unique feature is the ability to insert 'NOP' (or #C4) instructions anywhere in the written code and at the same time 'translating' 1802 branch instructions. This includes additional 'inserts' if a short branch has to be changed to a long branch and as such needs 3 bytes instead of 2; also the branch itself will in such cases be changed to a long branch. 
 
 Some other favourites games:
 * Get Your Gadget - from Jeroen Griffin and Robbert Nix
