@@ -164,6 +164,8 @@ I had DLOAD/DSAVE working for a while but the implementation wasn’t compatible
 
 Final version was Test ROM V1.17.
 
+Release is planned in a few weeks as COMX BASIC V1.04 & HSDC V1.00, disassembly showing code differences compared to COMX BASIC B1.03 can be found here: [comix.1.04_hsdc.1.00.asm](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/comix.1.04_hsdc.1.00.asm)
+
 
 
 
