@@ -20,9 +20,9 @@ HSDC Manual
 
 # Thanks
 I would like to thank:
-* Hank for the idea and input
-* Andrew for testing and the HW board design
+* Hank for the idea and his input on both FW and HW
+* Andrew for his input, testing and the HW board design
 * Lee for providing the binary load routine
-* Chuck for input about his routine
+* Chuck for his input and info about his routines
 * Herb for publishing Lee’s routine on his site
-* Tony for input about his formats
+* Tony for info about his formats
