@@ -1,5 +1,7 @@
 # Auto baud
 
+The default setting on startup and after a reset is for a COMiX running a CPU on 2.8 MHz and using 9600 Baud
+
 To change the baud rate setting or when using different CPU speeds first type the following on the COMX:
 BAUD
 
