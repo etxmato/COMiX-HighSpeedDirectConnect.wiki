@@ -21,7 +21,7 @@ The following types of programs can be saved:
 2. a BASIC program using DEFUS and including a machine language program at @4400 - DEFUS
 3. a Machine language program anywhere in COMiX memory
 
-For any of the 3 file types, first set the terminal SW in receiving mode (turn log mode on in TeraTerm):
+For any of the 3 file types, first set the terminal SW in receiving mode (turn log mode on in TeraTerm and specify a filename):
 ![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/40e101564fccbf1bf0b9d74b20c7c84fc7296fcd/images/teraterm%20save%20file%20(logging)%20in%20preparation%20for%20COMiX%20PSAVE.jpg)
 
 Then for types 1 and 2, on the COMiX type:
@@ -39,7 +39,8 @@ When the COMiX returns with the READY prompt stop the receiving mode in the PC t
 On the COMiX type:
 PLOAD
 
-In the terminal use the binary file send option to transfer a .comx files to the COMiX.
+In the terminal use the binary file send option to transfer a .comx files to the COMiX, in TeraTerm:
+![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/40e101564fccbf1bf0b9d74b20c7c84fc7296fcd/images/teraterm%20send%20file%20as%20binary%20COMiX%20in%20PLOAD%20state.jpg)
 
 When the COMiX returns with the READY prompt the file is loaded. 
 
