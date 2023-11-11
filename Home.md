@@ -18,6 +18,7 @@ HSDC Manual
 
 [COMX Resources](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Resources)
 
+# Thanks
 I would like to thank:
 * Hank for the idea and input
 * Andrew for testing and the HW board design
