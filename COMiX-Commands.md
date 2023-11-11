@@ -21,7 +21,7 @@ The following types of programs can be saved:
 2. a BASIC program using DEFUS and including a machine language program at @4400 - DEFUS
 3. a Machine language program anywhere in COMiX memory
 
-For any of the 3 file types, first set the terminal SW in receiving mode (turn log mode on in TeraTerm).
+For any of the 3 file types, first set the terminal SW in receiving mode (turn log mode on in TeraTerm):
 
 Then for types 1 and 2, on the COMiX type:
 PSAVE
