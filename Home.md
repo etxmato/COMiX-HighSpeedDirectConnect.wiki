@@ -17,3 +17,11 @@ HSDC Manual
 [COMX Software](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Software)
 
 [COMX Resources](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Resources)
+
+I would like to thank:
+* Hank for the idea and input
+* Andrew for testing and the HW board design
+* Lee for providing the binary load routine
+* Chuck for input about his routine
+* Herb for publishing Lee’s routine on his site
+* Tony for input about his formats
