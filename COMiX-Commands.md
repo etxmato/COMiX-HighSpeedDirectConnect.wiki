@@ -28,7 +28,7 @@ Then for types 1 and 2, on the COMiX type:
 PSAVE
 
 And for type 3, on the COMiX type:
-PSAVE `start`, 'end', 'exec'
+PSAVE `start`, `end`, `exec`
 
 Where start/end indicate machine language start and end address and exec the optional execution address. If exec is not specified the start address value will be saved as the execution address. 
 
