@@ -1,11 +1,11 @@
 # Auto baud
 
-The default baud rate (on power up and reset) is set to 9600 baud for a COMiX running a CPU on 2.8 MHz. 
+The default baud rate (on power on and reset) is set to 9600 baud for a COMiX running a CPU on 2.8 MHz. 
 
 To change the baud rate setting or when using different CPU speeds first type the following on the COMX:
 BAUD
 
-The COMiX is now waiting for a 'return' character from the terminal, type the return (on the terminal) and the COMiX will come back with the READY prompt. The new baud rate should now be set, a restart or power on will set the baud rate to default.
+The COMiX is now waiting for a 'return' character from the terminal, type the return (on the terminal) and the COMiX will come back with the READY prompt. The new baud rate should now be set. After every restart or power on the baud rate will be set to default value of 9600 baud.
 
 We have tested the following:
 - Default setting, COMiX CPU 2.8 MHz - 9600 Baud
@@ -18,7 +18,7 @@ We have tested the following:
 
 The following types of programs can be saved:
 1. a BASIC program
-2. a BASIC program using DEFUS and including a machine language program at @4401 - DEFUS
+2. a BASIC program using DEFUS and including a machine language program at @4400 - DEFUS
 3. a Machine language program anywhere in COMiX memory
 
 For any of the 3 file types, first set the terminal SW in receiving mode (turn log mode on in TeraTerm).
@@ -26,10 +26,10 @@ For any of the 3 file types, first set the terminal SW in receiving mode (turn l
 Then for types 1 and 2, on the COMiX type:
 PSAVE
 
-And for type 3,  on the COMiX type:
+And for type 3, on the COMiX type:
 PSAVE <start>, <end>, <exec>
 
-Where start/end indicate machine language start and end address and exec the optional execution address. If exec is not specified the start address value will be saved as execution address instead. 
+Where start/end indicate machine language start and end address and exec the optional execution address. If exec is not specified the start address value will be saved as the execution address. 
 
 When the COMiX returns with the READY prompt stop the receiving mode in the PC terminal SW (turn off log mode in TeraTerm).
 
@@ -38,11 +38,12 @@ When the COMiX returns with the READY prompt stop the receiving mode in the PC t
 On the COMiX type:
 PLOAD
 
-In the terminal use the binary file send option to transfer one of the .comx files (available in the Emma 02 archive) to the COMiX.
+In the terminal use the binary file send option to transfer a .comx files to the COMiX.
 
 When the COMiX returns with the READY prompt the file is loaded. 
 
 When loading type 1 and 2 (no additional info shown before READY), use RUN to start the program.
+
 When loading type 3, the execution address will be printed as: EXEC: @xxxx, use CALL(@xxxx) to start the program (where xxxx is the execution address as specified by the PLOAD command.
 
 A machine language example is ‘F&M Monitor English.comx’ which when loaded with PLOAD will load to address @9900-@A7FF and show EXEC: @A000. To start the program use: CALL(@A000).
