@@ -28,9 +28,9 @@ Then for types 1 and 2, on the COMiX type:
 PSAVE
 
 And for type 3, on the COMiX type:
-PSAVE `start`, `end`, `exec`
+PSAVE `start address`, `end address`, `execution address`
 
-Where start/end indicate machine language start and end address and exec the optional execution address. If exec is not specified the start address value will be saved as the execution address. 
+Where `start address`/`end address` indicate machine language start and end location and `execution address` the optional execution address. If execution address is not specified the start address value will be saved as the execution address. 
 
 When the COMiX returns with the READY prompt stop the receiving mode in the PC terminal SW (turn off log mode in TeraTerm).
 
