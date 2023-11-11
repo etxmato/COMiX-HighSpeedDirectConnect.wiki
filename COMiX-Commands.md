@@ -22,6 +22,7 @@ The following types of programs can be saved:
 3. a Machine language program anywhere in COMiX memory
 
 For any of the 3 file types, first set the terminal SW in receiving mode (turn log mode on in TeraTerm):
+![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/40e101564fccbf1bf0b9d74b20c7c84fc7296fcd/images/teraterm%20save%20file%20(logging)%20in%20preparation%20for%20COMiX%20PSAVE.jpg)
 
 Then for types 1 and 2, on the COMiX type:
 PSAVE
