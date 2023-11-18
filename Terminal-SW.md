@@ -7,4 +7,4 @@ Note that 1KB should load and save in about 1 second when using 9600 baud, e.g.,
 
 Default baud rate is set to 9600 baud for use with a COMiX running on 2.8 MHz.
 
-For other CPU or baud rates first use the BAUD command as described in [Auto Baud](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-COMiX-Commands#auto-baud).
+For other CPU or baud rates first use the BAUD command as described in [Auto Baud](COMiX-Commands#auto-baud).
