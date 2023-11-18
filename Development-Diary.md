@@ -171,14 +171,16 @@ I had DLOAD/DSAVE working for a while but the implementation wasn’t compatible
 
 Final version was Test ROM V1.17.
 
-Release is planned in a few weeks as COMX BASIC V1.04 & HSDC V1.00, disassembly showing code differences compared to COMX BASIC B1.03 can be found here: [comix.1.04_hsdc.1.00.asm](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/comix.1.04_hsdc.1.00.asm)
+Disassembly showing code differences compared to COMX BASIC B1.03 can be found here: [comix.1.04_hsdc.1.00.asm](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/comix.1.04_hsdc.1.00.asm)
 
 # November 17th
 
-Andrew received the adapter boards and everything is working. See below for some pictures.
+Andrew received and build the adapter board today! See below for some pictures.
 
 ![HSDC Build](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Build.jpeg)
 ![HSDC Adapter Red](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Adapter%20Red.png)
 ![HSDC Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Adapter.png)
 ![COMiX and HSDC Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/COMiX%20and%20HSDC%20Adapter.jpeg) 
+
+Release is planned soon, FW is available [here](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/roms).
 
