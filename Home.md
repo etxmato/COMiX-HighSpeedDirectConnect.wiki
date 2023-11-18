@@ -10,7 +10,7 @@ HSDC Manual
 
 * [Terminal SW](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Terminal-SW)
 
-[FW Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/FW-Development-Diary)
+[Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Development-Diary)
 
 [COMX FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-FW-Revision)
 
