@@ -13,4 +13,4 @@ Using the above circuit digram, you can wire a FTDI USB to TTL Serial Adapter pl
 
 We have tested the High Speed Direct Connect software and adapter circuit with several popular FTDI USB to TTL Serial adapter cables and all have worked as expected. Using a cable with a genuine FT232RL chip is a good idea. They can be found at most electronic retailers as well as online shops. 
 
-If you need a recommendation for an adapter, we have tested the extensively with the [DTech FTDI USB to TTL Serial 5V Adapter Cable](https://www.amazon.com/Serial-Adapter-Female-FT232RL-Windows/dp/B07RBK2P47) Cable that can be found on Amazon and have found it to be highly reliable. 
+If you need a recommendation for an adapter, we have tested the extensively with the [DTech FTDI USB to TTL Serial 5V Adapter Cable](https://www.amazon.com/Serial-Adapter-Female-FT232RL-Windows/dp/B07RBK2P47) that can be found on Amazon and have found it to be highly reliable. 
