@@ -8,7 +8,7 @@ Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current 
 
 Using the above circuit digram, you can wire a FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 or you can use the adapter card that we have designed that plugs into the COMiX-35 expansion port. The KiCad files and Gerbers can be found in the [Hardware Files section](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/adapter) of this Github repository.
 
-<img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/raw/main/images/HSDC%20Adapter%20Red.png" alt="" style="width: 25%; height: auto;">
+<img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/b3ecff28-b67f-4398-93b1-b49f1f1eb91e" width="25%" height="">
 
 We have tested the High Speed Direct Connect software and adapter circuit with several popular FTDI USB to TTL Serial adapter cables and all have worked as expected. Using a cable with a genuine FT232RL chip is a good idea. They can be found at most electronic retailers as well as online shops. 
 
