@@ -12,10 +12,10 @@ With the High Speed Direct Connect HW & SW for the COMiX it is possible to trans
 # Diary 
 * [Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Development-Diary)
 
-# COMX Information 
-* [COMX FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-FW-Revision)
-* [COMX Software](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Software)
-* [COMX Resources](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Resources)
+# COMX 
+* [FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-FW-Revision)
+* [Software](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Software)
+* [Resources](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Resources)
 
 # Thanks
 I would like to thank:
