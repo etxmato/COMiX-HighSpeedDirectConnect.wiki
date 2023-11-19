@@ -8,6 +8,7 @@ With the High Speed Direct Connect HW & SW for the COMiX it is possible to trans
 # Table of contents
 
 HSDC Manual
+* [COMiX Adapter](COMiX-Adapter)
 * [COMiX Commands](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMiX-Commands)
 * [Terminal SW](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Terminal-SW)
 
