@@ -4,7 +4,7 @@ The circuit to connect the COMiX-35 computer to the FTDI USB to TTL Serial Adapt
 
 ![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/COMiX%20FTDI%20Adapter%20Circuit.png)
 
-Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current drawn through the Rx on the TTL serial adapter cable. The 1N914 diode on the Q line is added as a precautionary measure as are the two 100 ohm resistors. 
+Note: _The 1N914 diode on the EF4 line is necessary to prevent parasitic current drawn through the Rx on the TTL serial adapter cable. The 1N914 diode on the Q line is added as a precautionary measure as are the two 100 ohm resistors. _
 
 Using the above circuit digram, you can wire a FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 or you can use the adapter card that we have designed that plugs into the COMiX-35 expansion port. The KiCad files and Gerbers can be found in the [Hardware Files section](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/adapter) of this Github repository.
 
