@@ -6,11 +6,13 @@ With the High Speed Direct Connect HW & SW for the COMiX it is possible to trans
 * [COMiX Adapter](COMiX-Adapter)
 * [COMiX Commands](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMiX-Commands)
 * [Terminal SW](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Terminal-SW)
-
-# Other information 
-* [Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Development-Diary)
 * [Hardware Files](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/adapter)
 * [Firmware Files](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/roms)
+
+# Diary 
+* [Development Diary](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/Development-Diary)
+
+# COMX Information 
 * [COMX FW Revisions](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-FW-Revision)
 * [COMX Software](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Software)
 * [COMX Resources](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMX-Resources)
