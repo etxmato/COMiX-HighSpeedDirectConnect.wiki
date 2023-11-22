@@ -3,8 +3,8 @@ Welcome to the COMiX High Speed Direct Connect wiki!
 With the High Speed Direct Connect HW & SW for the COMiX it is possible to transfer files between a modern PC and a COMiX. On the COMiX, PSAVE and PLOAD commands can be used with speeds of 9600 baud on a 2.8 Mhz CPU and 19200 baud on a 6 Mhz CPU.
 
 # HSDC Manual
-* [COMiX Edge Adapter](COMiX-Edge-Adapter)
 * [COMiX Direct Connection](COMiX-Direct-Connection)
+* [COMiX Edge Adapter](COMiX-Edge-Adapter)
 * [COMiX ROM](COMiX-ROM)
 * [COMiX Commands](COMiX-Commands)
 * [Terminal SW](Terminal-SW)
