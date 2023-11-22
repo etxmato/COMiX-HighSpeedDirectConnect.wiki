@@ -1,4 +1,4 @@
-To take advantage of the High Speed Direct Connect [COMiX commands](COMiX-commands) on the COMiX, a new FW ROM with the PSAVE and PLOAD High Speed Direct Connect routines is required.  
+To take advantage of the High Speed Direct Connect [COMiX commands](COMiX-commands) on the COMiX-35 computer, a new FW ROM with the PSAVE & PLOAD High Speed Direct Connect routines is required.  
 
 The new High Speed Direct Connect ROM removes the following functionality:
 * PSAVE for tape save
