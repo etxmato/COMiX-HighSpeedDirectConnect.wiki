@@ -1,1 +1,13 @@
-to be added…
+In progress...
+
+The High Speed Direct Connect circuit connects an FTDI USB to TTL Serial type adapter cable to the COMiX-35 computer, providing the ability to use a terminal program like TeraTerm to load and save programs between a COMiX-35 using the COMiX Direct Connection firmware from this Github repository and a host computer. 
+
+The circuit uses the Q bit output on the CDP1802 in the COMiX-35 computer to transmit data from the COMiX-35 to the host computer and it uses the the EF4 input on the CDP1802 in the COMiX-35 computer to receive data from the host computer.
+
+The circuit to connect the COMiX-35 computer to the FTDI USB to TTL Serial Adapter Cable is shown below. 
+
+![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/df1900ee-d52d-4355-9bfb-14bcf903728d)
+
+Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current drawn through the Rx on the TTL serial adapter cable. The 1N914 diode on the Q line is added as a precautionary measure as are the two 100 ohm resistors.
+
+Using the above circuit digram, you can wire a FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware.
