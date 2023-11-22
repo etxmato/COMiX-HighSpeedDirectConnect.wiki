@@ -11,7 +11,7 @@ Added one LDA R0 in the interrupt routine to secure that R0 is constantly increm
 Bug fix for issue that was causing some address values to be corrupted on a reset (0x4FF7 to 0x4FFF). This was caused by the fact that the stack counter was initially loaded with 0x4FFF. Later in the start up it was changed to 0xBDFF. It was possibly designed to work on a COMX with only 4K RAM. 
 
 # COMX BASIC V1.04 & HSDC V1.00
-Includes High Speed Direct Connect FW V1.00, see also [HSDC - COMiX Commands](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/HSDC-%E2%80%90-COMiX-Commands).
+Includes High Speed Direct Connect FW V1.00, see also [COMiX Commands](COMiX-Commands).
 
 Bug fixes:
 * Shape of #: top horizontal line 1 line lower 
