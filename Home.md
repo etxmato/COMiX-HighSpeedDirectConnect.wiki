@@ -14,7 +14,7 @@ With the High Speed Direct Connect HW & SW for the COMiX it is possible to trans
 * [Resources](COMX-Resources)
 
 # Appendix 
-* [FW Revisions](COMX-FW-Revision)
+* [FW Revisions](FW-Revision)
 * [Development Diary](Development-Diary)
 
 # Thanks
