@@ -2,7 +2,7 @@ To simplify the connection between a COMiX-35 computer and the host computer to 
 
 <p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/b3ecff28-b67f-4398-93b1-b49f1f1eb91e" width="25%" height=""></p>
 
-The circuit for the card is detailed in the [COMiX Direct Connection](COMiX-Direct-Connection) page. The adapter card has a 6-pin header for the FTDI USB to TTL Serial Adapter Cable and a 44-pin edge connector for the COMiX-35 computer. Below is a photo of our COMiX-35 computer under test using the COMiX Edge Adapter card to connect to a host Windows computer using the Teraterm terminal program. 
+The circuit for the card is detailed in the [COMiX Direct Connection](COMiX-Direct-Connection) page. The adapter card has a 6-pin header for the FTDI USB to TTL Serial Adapter Cable and a 44-pin edge connector for the COMiX-35 computer. Below is a photo of our COMiX-35 computer under test, using the COMiX Edge Adapter card to connect to a host Windows computer using the Teraterm terminal program. 
 
 ![IMG_9917 2](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/c516a5d7-429e-469b-bbd5-555d4c44601d) 
 
