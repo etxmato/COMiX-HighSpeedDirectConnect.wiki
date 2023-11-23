@@ -8,4 +8,6 @@ The circuit to connect the COMiX-35 computer to the FTDI USB to TTL Serial Adapt
 
 Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current drawn through the Rx on the TTL serial adapter cable. The 1N914 diode on the Q line is added as a precautionary measure as are the two 100 ohm resistors.
 
-Using the above circuit digram, you can wire a FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware.
+Using the above circuit digram, you can wire a FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware. 
+
+If you would rather not wire the FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 computer we have designed a [COMiX Edge Adapter](COMiX-Edge-Adapter) card that plugs into the 44-pin adapter card on the COMiX-35 main board.
