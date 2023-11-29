@@ -10,6 +10,6 @@ Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current 
 
 Using the above circuit diagram, you can wire a USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware. 
 
-![Comix Direct Connect](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/695483be-1247-478f-97da-38c392044d1c)
+![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/overall%20connection%20graphic%20A.jpg)
 
 If you would rather not wire the USB to TTL Serial Adapter plug directly to your COMiX-35 computer we have designed a [COMiX Edge Adapter](COMiX-Edge-Adapter) card that plugs into the 44-pin adapter card on the COMiX-35 main board.
