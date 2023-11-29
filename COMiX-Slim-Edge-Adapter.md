@@ -1,4 +1,4 @@
-![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Slim%20Adapter%20E.jpg)
+<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Slim%20Adapter%20E.jpg" width="25%" height=""></p>
 
 Similar to the plain edge adapter except designed for less overhang of the board itself as well as less overhang of the 6 pin header. The two slots to the right comprise a handy finger pull.  The two right side corners are rounded to eliminate those unnecessary sharp corners.
 
