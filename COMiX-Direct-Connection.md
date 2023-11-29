@@ -6,9 +6,7 @@ The circuit to connect the COMiX-35 computer to the USB to TTL Serial Adapter Ca
 
 ![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/df1900ee-d52d-4355-9bfb-14bcf903728d)
 
-![image](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/151724719/3cbbb7fa-f9eb-4a58-be19-17873f6b6fcb)
-
-
+![]https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/edge.png)
 
 Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current drawn through the Rx on the TTL serial adapter cable. The 1N914 diode on the Q line is added as a precautionary measure as are the two 100 ohm resistors.
 
