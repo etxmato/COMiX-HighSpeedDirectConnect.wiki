@@ -2,7 +2,7 @@ The High Speed Direct Connect circuit connects an FTDI USB to TTL Serial type ad
 
 The circuit uses the Q bit output on the CDP1802 in the COMiX-35 computer to transmit data from the COMiX-35 to the host computer and it uses the the EF4 input on the CDP1802 of the COMiX-35 computer to receive data from the host computer.
 
-The circuit to connect the COMiX-35 computer to the FTDI USB to TTL Serial Adapter Cable is shown below. 
+The circuit to connect the COMiX-35 computer to the USB to TTL Serial Adapter Cable is shown below. 
 
 ![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/df1900ee-d52d-4355-9bfb-14bcf903728d)
 
@@ -10,4 +10,4 @@ Note: The 1N914 diode on the EF4 line is necessary to prevent parasitic current 
 
 Using the above circuit diagram, you can wire a FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware. 
 
-If you would rather not wire the FTDI USB to TTL Serial Adapter plug directly to your COMiX-35 computer we have designed a [COMiX Edge Adapter](COMiX-Edge-Adapter) card that plugs into the 44-pin adapter card on the COMiX-35 main board.
+If you would rather not wire the USB to TTL Serial Adapter plug directly to your COMiX-35 computer we have designed a [COMiX Edge Adapter](COMiX-Edge-Adapter) card that plugs into the 44-pin adapter card on the COMiX-35 main board.
