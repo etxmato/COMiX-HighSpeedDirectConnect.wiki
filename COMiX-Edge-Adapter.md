@@ -9,7 +9,7 @@ The circuit for the card is detailed in the [COMiX Direct Connection](COMiX-Dire
 
 KiCad files and Gerbers can be found in the [Hardware Files section](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/adapter) of this Github repository that you can use to have a board fabricated using an online PCB fabrication service.
 
-We have tested the High Speed Direct Connect software and adapter circuit with several USB to TTL Serial adapter cables and all have worked as expected. Any USB TTL Serial adapter cable (sometimes referred to FTDI USB TTL Serial adapter cables) should work.
+We have tested the High Speed Direct Connect firmware and adapter circuit with several USB to TTL Serial adapter cables and all have worked as expected. Any USB TTL Serial adapter cable (sometimes referred to FTDI USB TTL Serial adapter cables) should work.
 
 During the development of the COMiX High Speed Direct Connect system we tested our work extensively with a [DTech FTDI USB to TTL Serial 5V Adapter Cable](https://www.amazon.com/Serial-Adapter-Female-FT232RL-Windows/dp/B07RBK2P47). It can be found on Amazon and have found it to be highly reliable. 
 
