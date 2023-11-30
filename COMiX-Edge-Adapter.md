@@ -1,3 +1,5 @@
+
+![COMiX-Edge-Connector-Smooth](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/b7123bac-f90f-4d21-bc57-60f1fa69645a)
 To simplify the connection between a COMiX-35 computer and the host computer to load and save programs using a terminal program like TeraTerm, we have designed an adapter card that plugs into the 44 pin expansion plug on the upper right side of the COMiX-35 computer. 
 
 <p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/b3ecff28-b67f-4398-93b1-b49f1f1eb91e" width="25%" height=""></p>
