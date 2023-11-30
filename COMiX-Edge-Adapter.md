@@ -5,7 +5,7 @@ To simplify the connection between a COMiX-35 computer and the host computer to 
 
 The circuit for the card is detailed in the [COMiX Direct Connection](COMiX-Direct-Connection) page. The adapter card has a 6-pin header for the USB to TTL Serial Adapter Cable and a 44-pin edge connector for the COMiX-35 computer. Below is a photo of our COMiX-35 computer under test, using the COMiX Edge Adapter card to connect to a host Windows computer using the Teraterm terminal program. 
 
-<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/3e7200d7-ad41-4b66-9954-64ffd9e27e80.jpg"></p>
+<p><img src="https://raw.githubusercontent.com/etxmato/COMiX-HighSpeedDirectConnect/main/images/COMiX%20and%20HSDC%20Adapter.jpeg"></p>
 
 KiCad files and Gerbers can be found in the [Hardware Files section](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/adapter) of this Github repository that you can use to have a board fabricated using an online PCB fabrication service.
 
