@@ -9,6 +9,8 @@ The circuit for the card is detailed in the [COMiX Direct Connection](COMiX-Dire
 
 KiCad files and Gerbers can be found in the [Hardware Files section](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/main/adapter) of this Github repository that you can use to have a board fabricated using an online PCB fabrication service.
 
-We have tested the High Speed Direct Connect software and adapter circuit with several popular FTDI USB to TTL Serial adapter cables and all have worked as expected. Using a cable with a genuine FT232RL chip is recommended. They can be found at most electronic retailers as well as online shops. 
+We have tested the High Speed Direct Connect software and adapter circuit with several popular FTDI type USB to TTL Serial adapter cables and all have worked as expected. Using a cable with a genuine FT232RL chip is recommended but any FTDI type cable found at electronic retailers and online shops should work.
 
 If you need a recommendation for an adapter, we have tested the extensively with the [DTech FTDI USB to TTL Serial 5V Adapter Cable](https://www.amazon.com/Serial-Adapter-Female-FT232RL-Windows/dp/B07RBK2P47) that can be found on Amazon and have found it to be highly reliable. 
+
+We’ve also designed a COMiX Slim Edge Adapter. [Click here](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMiX-Slim-Edge-Adapter) to view the COMiX Slim Edge Adapter.
