@@ -6,7 +6,7 @@ The circuit to connect the COMiX-35 computer to the USB to TTL Serial Adapter Ca
 
 ![](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/edge.png)
 
-Using the above circuit diagram, you can wire a USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware. We have tested the High Speed Direct Connect software and adapter circuit with several USB to TTL Serial adapter cables and all have worked as expected. Any USB TTL Serial adapter cable (sometimes referred to FTDI USB TTL Serial adapter cables) should work.
+Using the above circuit diagram, you can wire a USB to TTL Serial Adapter plug directly to your COMiX-35 to use with the COMiX Direct Connection firmware. We have tested the High Speed Direct Connect firmware and adapter circuit with several USB to TTL Serial adapter cables and all have worked as expected. Any USB TTL Serial adapter cable (sometimes referred to FTDI USB TTL Serial adapter cables) should work.
 
 **Note:** _The 1N914 diode on the EF4 line is necessary to prevent parasitic current drawn through the Rx on the TTL serial adapter cable. The 1N914 diode on the Q line is added as a precautionary measure as are the two 100 ohm resistors._
 
