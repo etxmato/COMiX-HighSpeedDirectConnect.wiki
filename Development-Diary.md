@@ -183,3 +183,7 @@ Andrew received and build the adapter board today! See below for some pictures.
 ![HSDC Adapter Red](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Adapter%20Red.png)
 ![HSDC Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC%20Adapter.png)
 ![COMiX and HSDC Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/COMiX%20and%20HSDC%20Adapter.jpeg) 
+
+# December 1st
+
+Wiki 'ready' and release message published to [Cosmac Elf Group](https://groups.io/g/cosmacelf)
