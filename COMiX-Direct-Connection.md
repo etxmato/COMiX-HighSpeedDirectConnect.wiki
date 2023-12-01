@@ -12,6 +12,7 @@ Using the above circuit diagram, you can wire a USB to TTL Serial Adapter plug d
 
 ![Comix Direct Connect](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/695483be-1247-478f-97da-38c392044d1c)
 
-If you would rather not wire the USB to TTL Serial Adapter plug directly to your COMiX-35 computer we have designed a [COMiX Edge Adapter](COMiX-Edge-Adapter) card that plugs into the 44-pin adapter card on the COMiX-35 main board.
+If you would rather not wire the USB to TTL Serial Adapter plug directly to your COMiX-35 computer we have designed two versions of a card that plugs into the 44-pin adapter card on the COMiX-35 main board:
 
-We’ve also designed a [COMiX Slim Edge Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMiX-Slim-Edge-Adapter).
+[COMiX Edge Adapter](COMiX-Edge-Adapter)
+[COMiX Slim Edge Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMiX-Slim-Edge-Adapter).
