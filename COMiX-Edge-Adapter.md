@@ -12,5 +12,3 @@ KiCad files and Gerbers can be found in the [Hardware Files section](https://git
 We have tested the High Speed Direct Connect firmware and adapter circuit with several USB to TTL Serial adapter cables and all have worked as expected. Any USB TTL Serial adapter cable (sometimes referred to FTDI USB TTL Serial adapter cables) should work.
 
 During the development of the COMiX High Speed Direct Connect system we tested our work extensively with a [DTech FTDI USB to TTL Serial 5V Adapter Cable](https://www.amazon.com/Serial-Adapter-Female-FT232RL-Windows/dp/B07RBK2P47). It can be found on Amazon and we have found it to be highly reliable. 
-
-We’ve also designed a COMiX Slim Edge Adapter. [Click here](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/wiki/COMiX-Slim-Edge-Adapter) to view the COMiX Slim Edge Adapter.
