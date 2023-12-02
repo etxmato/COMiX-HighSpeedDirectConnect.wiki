@@ -1,7 +1,7 @@
 
 To simplify the connection between a COMiX-35 computer and the host computer to load and save programs using a terminal program like TeraTerm, we have designed an adapter card that plugs into the 44 pin expansion plug on the upper right side of the COMiX-35 computer. 
 
-<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/assets/2935397/1f2b29ad-be95-4c36-ada6-6a8f30cf3015.png" width="25%" height=""></p>
+<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/COMiX-Edge-Connector-Smooth.png" width="25%" height=""></p>
 
 The circuit for the card is detailed in the [COMiX Direct Connection](COMiX-Direct-Connection) page. The adapter card has a 6-pin header for the USB to TTL Serial Adapter Cable and a 44-pin edge connector for the COMiX-35 computer. Below is a photo of our COMiX-35 computer under test, using the COMiX Edge Adapter card to connect to a host Windows computer using the Teraterm terminal program. 
 
