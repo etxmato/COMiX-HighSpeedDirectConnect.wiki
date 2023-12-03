@@ -90,4 +90,4 @@ PR A(1)
 PR A(2)
 PR A(3)
 
-
+Note that .comx fileS saved with DSAVE on Emma 02 or the COMX SuperBoard, can currently not be loaded with DLOAD. Compatible versions for both will be released later.
