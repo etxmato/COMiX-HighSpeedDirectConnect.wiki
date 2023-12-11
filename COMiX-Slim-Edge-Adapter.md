@@ -1,8 +1,10 @@
 Similar to the [COMiX Edge Adapter](COMiX-Edge-Adapter) except designed for less overhang of the board itself as well as less overhang of the 6 pin header. The two slots to the right comprise a handy finger pull.
 
-<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC Slim Adapter F.jpg" width="25%" height=""></p>
+<p><img src="[https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/HSDC Slim Adapter F.jpg](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/CHDC-Edge_Adapter_Slim.png)" width="25%" height=""></p>
 
 Uses a cable with a CH340 or FT232 USB/ IC.  The CH340 will be used in a lot of the adapter cables terminating in a 6 pin header.  It is less expensive than an FT232, works well, and is not cloned as the FT232 is, so for those reasons it is recommended.
 
-Full design files for the PCB as pictured are a work in progress.  When available they will be stored here; and announced and stored at the [COSMAC ELF Group](https://groups.io/g/cosmacelf). Boards made up may be made available for purchase in the US.  If and when that happens, it will be posted here in the Wiki.
+Full design files for the PCB as pictured are available Here: [COMiX Slim Edge Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/b862d78e5fa5a81fb067452e5f0fbbd36b79f050/adapter_slim) 
+
+Boards made up may be made available for purchase in the US.  If and when that happens, it will be posted here in the Wiki.
 
