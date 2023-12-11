@@ -6,7 +6,7 @@ Uses a cable with a CH340 or FT232 USB/ IC.  The CH340 will be used in a lot of 
 
 Below is a photo of our COMiX-35 computer under test, using the COMiX Edge Adapter card to connect to a host Windows computer using the Teraterm terminal program. 
 
-<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/IMG_9994.jpeg"></p>
+<p><img src="https://github.com/etxmato/COMiX-HighSpeedDirectConnect/blob/main/images/IMG_9994-A.jpeg"></p>
 
 Full design files for the PCB as pictured are available on our GitHub repository, here: [COMiX Slim Edge Adapter](https://github.com/etxmato/COMiX-HighSpeedDirectConnect/tree/b862d78e5fa5a81fb067452e5f0fbbd36b79f050/adapter_slim) 
 
