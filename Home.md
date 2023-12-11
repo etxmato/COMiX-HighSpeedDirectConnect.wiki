@@ -5,6 +5,7 @@ With the High Speed Direct Connect HW & SW for the COMiX it is possible to trans
 # HSDC Manual
 * [COMiX Direct Connection](COMiX-Direct-Connection)
 * [COMiX Edge Adapter](COMiX-Edge-Adapter)
+* [COMiX Slim Edge Adapter](COMiX-Slim-Edge-Adapter)
 * [COMiX ROM](COMiX-ROM)
 * [COMiX Commands](COMiX-Commands)
 * [Terminal SW](Terminal-SW)
