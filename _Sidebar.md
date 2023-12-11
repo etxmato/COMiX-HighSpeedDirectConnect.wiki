@@ -1,10 +1,10 @@
 # HSDC Manual
 * [COMiX Direct Connection](COMiX-Direct-Connection)
-* [COMiX Commands](COMiX-Commands)
 * [COMiX Edge Adapter](COMiX-Edge-Adapter)
 * [COMiX Slim Edge Adapter](COMiX-Slim-Edge-Adapter)
-* [Terminal SW](Terminal-SW)
 * [COMiX ROM](COMiX-ROM)
+* [COMiX Commands](COMiX-Commands)
+* [Terminal SW](Terminal-SW)
 
 # COMX
 * [Software](COMX-Software)
